@@ -2,6 +2,14 @@
   "name": "codex-multi-account-installer",
   "version": "0.1.0",
   "description": "Installs and patches the official Codex CLI with multi-account rotation commands.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diegorodriguez-hellomatik/codex-multi-account-installer.git"
+  },
+  "homepage": "https://github.com/diegorodriguez-hellomatik/codex-multi-account-installer",
+  "bugs": {
+    "url": "https://github.com/diegorodriguez-hellomatik/codex-multi-account-installer/issues"
+  },
   "type": "module",
   "bin": {
     "codex-multi-account": "bin/codex-multi-account.js"
