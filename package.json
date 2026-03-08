@@ -1,0 +1,29 @@
+{
+  "name": "codex-multi-account-installer",
+  "version": "0.1.0",
+  "description": "Installs and patches the official Codex CLI with multi-account rotation commands.",
+  "type": "module",
+  "bin": {
+    "codex-multi-account": "bin/codex-multi-account.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node --check bin/codex-multi-account.js && node --check lib/installer.js",
+    "format": "prettier --check .",
+    "format:write": "prettier --write ."
+  },
+  "files": [
+    "AGENTS.md",
+    "README.md",
+    "assets",
+    "bin",
+    "lib",
+    "test"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}
